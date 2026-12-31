@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rmfkt"
+version = "0.1.0"
+description = "Dynamic learner uncertainty inference from observed exercise histories"
+requires-python = ">=3.12"
+dependencies = ["torch>=2.8,<2.9", "numpy"]
+
+[tool.setuptools]
+py-modules = []
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["models", "models.rmfkt", "metrics", "exps", "exps.coordination", "exps.pomdp",
+           "data_process", "data_process.common"]
+namespaces = true
